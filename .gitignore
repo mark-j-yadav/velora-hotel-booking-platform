@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+!.env.example
+*.log
+.mysql/
+.mysql-data/
+mysql-*.zip
+dev-server*.log
+my.ini
+*.tsbuildinfo

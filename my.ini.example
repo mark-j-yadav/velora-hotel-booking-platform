@@ -1,0 +1,13 @@
+[mysqld]
+basedir="C:/path/to/mysql"
+datadir="C:/path/to/VeloraMysqlData"
+port=3306
+bind-address=127.0.0.1
+mysqlx=0
+character-set-server=utf8mb4
+collation-server=utf8mb4_unicode_ci
+
+[client]
+port=3306
+host=127.0.0.1
+default-character-set=utf8mb4
