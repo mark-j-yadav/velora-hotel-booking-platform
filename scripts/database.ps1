@@ -2,7 +2,7 @@ param([ValidateSet('start','stop','status')][string]$Action = 'status')
 $Root = Split-Path -Parent $PSScriptRoot
 $MySqlRoot = Join-Path $Root '.mysql\mysql-8.0.46-winx64'
 $Config = Join-Path $Root 'my.ini'
-$PidFile = 'C:\Users\jiten\AppData\Local\VeloraMysqlData\velora.pid'
+$PidFile = Join-Path $env:LOCALAPPDATA 'VeloraMysqlData\velora.pid'
 
 switch ($Action) {
   'start' {
